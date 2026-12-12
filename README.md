@@ -14,6 +14,7 @@ intraoral sensor `.iosb` files into PNG images.
 ## Files
 - `convert.py` — the converter (~20 lines)
 - `requirements.txt` — dependencies (`zstandard`, `numpy`, `Pillow`)
+- `20261208_141847.iosb` — sample input (produces `result.png`)
 - `result.png` — sample output
 - `LICENSE` — MIT
 
